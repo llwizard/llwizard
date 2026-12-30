@@ -7,15 +7,15 @@
       fill: #58a6ff;
     }
     .marquee {
-      animation: scroll 10s linear infinite;
+      animation: scroll 12s linear infinite;
     }
     @keyframes scroll {
-      0% { transform: translateX(820px); }
-      100% { transform: translateX(-600px); }
+      0% { transform: translateX(800px); }
+      100% { transform: translateX(-850px); }
     }
   </style>
   
   <text y="33" class="text marquee">
-    Vibecoder? &#160;&#160;&#160;•&#160;&#160;&#160; Соси яйца :)
+    Vibecoder? &#160;&#160;&#160;•&#160;&#160;&#160; Соси яйца :) &#160;&#160;&#160;•&#160;&#160;&#160; Vibecoder? &#160;&#160;&#160;•&#160;&#160;&#160; Соси яйца :)
   </text>
 </svg>
